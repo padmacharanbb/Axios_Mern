@@ -1,0 +1,100 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "PADMACHARAN B",
+      "age": 19,
+      "city": "Erode"
+    },
+    {
+      "id": 2,
+      "name": " Gokul V",
+      "age": 19,
+      "city": "Tiruppur"
+    },
+    {
+      "id": 3,
+      "name": "Ashok Kumar",
+      "age": 20,
+      "city": "Tenkasi"
+    },
+    {
+      "id": 4,
+      "name": "Dharani Daran V",
+      "age": 20,
+      "city": "Erode"
+    },
+    {
+      "id": 5,
+      "name": " Vinoth M",
+      "age": 21,
+      "city": "Tirunelveli"
+    },
+    {
+      "id": 6,
+      "name": "Pavithra devi B",
+      "age": 20,
+      "city": "Vellore"
+    },
+    {
+      "id": 7,
+      "name": " Kuralarasan P",
+      "age": 20,
+      "city": "Salem"
+    },
+    {
+      "id": 8,
+      "name": " Parthasarathy",
+      "age": 28,
+      "city": "karur"
+    },
+    {
+      "id": 9,
+      "name": " Sabari Nathan",
+      "age": 24,
+      "city": "Chennai"
+    },
+    {
+      "id": 10,
+      "name": " Harish Ram",
+      "age": 25,
+      "city": "Trichy"
+    },
+    {
+      "id": 11,
+      "name": " Mohana Krishnan",
+      "age": "28",
+      "city": "Pollachi"
+    },
+    {
+      "id": 12,
+      "name": "Archana",
+      "age": 18,
+      "city": "Ooty"
+    },
+    {
+      "id": 13,
+      "name": "Harchana",
+      "age": 18,
+      "city": "Ooty"
+    },
+    {
+      "id": 14,
+      "name": "Swetha S",
+      "age": 24,
+      "city": "Madurai"
+    },
+    {
+      "id": 15,
+      "name": "Priya",
+      "age": 15,
+      "city": "Coimbatore"
+    },
+    {
+      "id": "2911",
+      "name": "Padhu",
+      "age": 17,
+      "city": "cbe"
+    }
+  ]
+}
